@@ -1,6 +1,6 @@
 package org.leo.goanno.generate.impl;
 
-import org.apache.commons.lang.time.DateFormatUtils;
+import org.leo.goanno.utils.DateFormatUtils;
 import org.leo.goanno.generate.Generator;
 import org.leo.goanno.model.GenerateInfo;
 import org.leo.goanno.template.ParamTemplate;

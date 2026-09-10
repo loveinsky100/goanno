@@ -1,6 +1,6 @@
 package org.leo.goanno.template.impl;
 
-import org.apache.commons.lang.StringUtils;
+import org.leo.goanno.utils.StringUtils;
 import org.leo.goanno.template.ParamTemplate;
 import org.leo.goanno.template.constants.Templates;
 import org.leo.goanno.utils.FuncUtils;

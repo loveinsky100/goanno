@@ -7,7 +7,7 @@ import com.intellij.openapi.actionSystem.PlatformDataKeys;
 import com.intellij.openapi.command.WriteCommandAction;
 import com.intellij.openapi.editor.*;
 import com.intellij.openapi.project.Project;
-import org.apache.commons.lang.StringUtils;
+import org.leo.goanno.utils.StringUtils;
 import org.leo.goanno.model.GenerateResult;
 import org.leo.goanno.utils.GeneratorUtils;
 import org.leo.goanno.model.GenerateInfo;

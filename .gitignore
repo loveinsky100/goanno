@@ -3,3 +3,5 @@ output/
 *.jar
 *.iml
 out/
+build/
+dist/

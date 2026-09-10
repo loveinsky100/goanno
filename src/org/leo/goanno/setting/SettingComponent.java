@@ -11,7 +11,6 @@ import com.intellij.openapi.ui.DialogWrapper;
 import com.intellij.openapi.vfs.LocalFileSystem;
 import com.intellij.openapi.vfs.VirtualFile;
 import com.intellij.openapi.vfs.VirtualFileWrapper;
-import com.intellij.util.io.IOUtil;
 import org.jetbrains.annotations.Nullable;
 import org.leo.goanno.utils.CommonUtils;
 

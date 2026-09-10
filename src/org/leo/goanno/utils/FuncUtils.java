@@ -1,6 +1,5 @@
 package org.leo.goanno.utils;
 
-import org.apache.commons.lang.StringUtils;
 import org.leo.goanno.model.GenerateEnums;
 import org.leo.goanno.model.GenerateInfo;
 

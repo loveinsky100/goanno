@@ -1,7 +1,7 @@
 <idea-plugin>
   <id>org.leo.goanno</id>
   <name>Goanno</name>
-  <version>3.1.0</version>
+  <version>3.1.1</version>
   <vendor email="xuyangze@gmail.com" url="https://github.com/loveinsky100/goanno/">@Goanno</vendor>
 
   <description><![CDATA[
@@ -33,7 +33,7 @@
     ]]></description>
 
   <!-- please see https://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/build_number_ranges.html for description -->
-  <idea-version since-build="173.0"/>
+  <idea-version since-build="262.0"/>
 
   <!-- please see https://www.jetbrains.org/intellij/sdk/docs/basics/getting_started/plugin_compatibility.html
        on how to target different products -->

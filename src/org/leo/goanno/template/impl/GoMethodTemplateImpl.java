@@ -1,7 +1,7 @@
 package org.leo.goanno.template.impl;
 
-import org.apache.commons.lang.StringUtils;
-import org.apache.commons.lang.time.DateFormatUtils;
+import org.leo.goanno.utils.StringUtils;
+import org.leo.goanno.utils.DateFormatUtils;
 import org.leo.goanno.model.GoMethod;
 import org.leo.goanno.model.GoType;
 import org.leo.goanno.template.GoMethodTemplate;
