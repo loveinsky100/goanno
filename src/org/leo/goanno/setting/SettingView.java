@@ -2,9 +2,8 @@ package org.leo.goanno.setting;
 
 import com.intellij.openapi.project.Project;
 import com.intellij.ui.tabs.JBTabs;
+import com.intellij.ui.tabs.JBTabsFactory;
 import com.intellij.ui.tabs.TabInfo;
-import com.intellij.ui.tabs.TabsListener;
-import com.intellij.ui.tabs.impl.JBTabsImpl;
 
 import javax.swing.*;
 import java.awt.*;
@@ -87,7 +86,8 @@ public class SettingView {
     }
 
     public JPanel initNorth() {
-        JBTabs tabs = new JBTabsImpl(project);
+        // 使用公开工厂而非 JBTabsImpl（后者被平台标注为 ApiStatus.Internal，随时可能变更）
+        JBTabs tabs = JBTabsFactory.createTabs(project);
         for (SettingConfig config : this.settingConfigs) {
             JPanel tabPanel = new JPanel();
 
