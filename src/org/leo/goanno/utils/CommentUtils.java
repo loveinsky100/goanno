@@ -1,6 +1,5 @@
 package org.leo.goanno.utils;
 
-import org.apache.commons.lang.StringUtils;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -78,6 +77,8 @@ public class CommentUtils {
             comments.add(matchLine);
         }
 
-        return StringUtils.join(comments, "\n");
+        // 用 JDK 原生 String.join 替代 commons-lang：平台 shim 中的 lang2 StringUtils 继承自 lang3，
+        // join 重载会因 Collection 同时满足 Iterable 而产生编译歧义（issues: 平台 2026.2）
+        return String.join("\n", comments);
     }
 }

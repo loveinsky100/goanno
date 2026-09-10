@@ -1,6 +1,6 @@
 package org.leo.goanno.test;
 
-import org.apache.commons.lang.StringUtils;
+import org.leo.goanno.utils.StringUtils;
 import org.leo.goanno.model.GenerateResult;
 import org.leo.goanno.utils.CommentUtils;
 import org.leo.goanno.utils.FuncUtils;

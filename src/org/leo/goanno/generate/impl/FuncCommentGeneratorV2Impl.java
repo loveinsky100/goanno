@@ -1,6 +1,6 @@
 package org.leo.goanno.generate.impl;
 
-import org.apache.commons.lang.StringUtils;
+import org.leo.goanno.utils.StringUtils;
 import org.leo.goanno.generate.Generator;
 import org.leo.goanno.model.GenerateInfo;
 import org.leo.goanno.model.GoMethod;
